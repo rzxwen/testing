@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Chelsea - Creating unique brands through innovative design and strategic thinking"
+    />
+    <title>Chelsea| Creating Unique Brands</title>
+
+    <!-- Manrope Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Yeseva+One&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/index.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-to-main">Skip to main content</a>
+
+    <!-- Header -->
+    <header class="site-header" role="banner">
+      <nav class="header-nav" role="navigation" aria-label="Main navigation">
+        <a
+          href="../index.html"
+          class="brand-logo"
+          aria-label="Chelsea Huang - Home"
+          >Chelsea Huang</a
+        >
+
+        <button
+          class="mobile-menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="main-nav-list"
+          type="button"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+
+        <ul class="nav-menu" id="main-nav-list" role="menubar">
+          <li role="none">
+            <a href="../info.html" class="nav-link" role="menuitem">INFO</a>
+          </li>
+          <li role="none">
+            <a href="#work" class="nav-link" role="menuitem" data-smooth-scroll
+              >PROJECTS</a
+            >
+          </li>
+          <li role="none">
+            <a
+              href="../resume.html"
+              class="nav-link nav-link--cta"
+              role="menuitem"
+              >RESUME</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content" class="main-content" role="main">
+      <!-- Hero Section -->
+      <section class="hero-section" aria-labelledby="hero-title" role="banner">
+        <div class="hero-content">
+          <div class="hero-icon" aria-hidden="true">
+            <img
+              src="images\indexchelseaicon.jpeg"
+              alt="Chelsea Huang logo"
+              width="275"
+              height="216"
+              loading="lazy"
+            />
+          </div>
+          <h1 id="hero-title" class="hero-title">Game Design / UIUX Design</h1>
+          <p class="hero-description">
+            Bachelor of Arts | Interactive Arts and Technology
+          </p>
+          <div class="scroll-indicator" aria-hidden="true">
+            <span class="scroll-text">SCROLL DOWN</span>
+            <div class="scroll-arrow">↓</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Portfolio Section -->
+      <section
+        class="portfolio-section"
+        aria-labelledby="portfolio-title"
+        id="work"
+        role="region"
+      >
+        <div class="portfolio-container">
+          <!-- Featured Project -->
+          <a
+            href="projects/project-template-1.html"
+            class="project-card featured-project"
+            aria-labelledby="featured-title"
+            aria-describedby="featured-description"
+          >
+            <div class="project-content">
+              <div
+                class="project-image"
+                role="img"
+                aria-label="Tranquility Chan-hall project preview"
+              ></div>
+              <button
+                class="view-button"
+                aria-label="View Tranquility Chan-hall project details"
+                tabindex="-1"
+              >
+                VIEW
+              </button>
+              <div
+                class="project-info"
+                role="region"
+                aria-labelledby="featured-title"
+              >
+                <div class="project-category" aria-label="Project category">
+                  UX GAME ENVIRONMENT DESIGN
+                </div>
+                <h3 id="featured-title" class="project-title">
+                  Tranquility: Chan-hall
+                </h3>
+                <!-- <p id="featured-description" class="project-description">
+                  A zen garden design for Cyberpunk 2077 creating peaceful
+                  spaces in chaotic environments
+                </p> -->
+              </div>
+            </div>
+          </a>
+
+          <!-- Project 2 -->
+          <a
+            href="projects/project-template-2.html"
+            class="project-card"
+            aria-labelledby="project2-title"
+            aria-describedby="project2-description"
+          >
+            <div class="project-content">
+              <div
+                class="project-image"
+                role="img"
+                aria-label="PiggyLight project preview"
+              ></div>
+              <button
+                class="view-button"
+                aria-label="View PiggyLight project details"
+                tabindex="-1"
+              >
+                VIEW
+              </button>
+              <div
+                class="project-info"
+                role="region"
+                aria-labelledby="project2-title"
+              >
+                <div class="project-category" aria-label="Project category">
+                  MATERIAL DESIGN
+                </div>
+                <h3 id="project2-title" class="project-title">
+                  PiggyLight - Comfort flashlight for kids
+                </h3>
+                <!-- <p id="project2-description" class="project-description">
+                  A playful and comforting flashlight design for children,
+                  combining safety and fun.
+                </p> -->
+              </div>
+            </div>
+          </a>
+
+          <!-- Project 3 -->
+          <a
+            href="projects/project-template-3.html"
+            class="project-card"
+            aria-labelledby="project3-title"
+            aria-describedby="project3-description"
+          >
+            <div class="project-content">
+              <div
+                class="project-image"
+                role="img"
+                aria-label="E-commerce Platform project preview"
+              ></div>
+              <button
+                class="view-button"
+                aria-label="View E-commerce Platform project details"
+                tabindex="-1"
+              >
+                VIEW
+              </button>
+              <div
+                class="project-info"
+                role="region"
+                aria-labelledby="project3-title"
+              >
+                <div class="project-category" aria-label="Project category">
+                  ANIMATION
+                </div>
+                <h3 id="project3-title" class="project-title">
+                  The Great Egg Hunt
+                </h3>
+                <!-- <p id="project3-description" class="project-description">
+                </p> -->
+              </div>
+            </div>
+          </a>
+
+          <!-- Portfolio Info -->
+          <div
+            class="portfolio-info"
+            role="region"
+            aria-labelledby="portfolio-title"
+          >
+            <div class="portfolio-label" aria-label="Section label">
+              SELECTED WORK
+            </div>
+            <h2 id="portfolio-title" class="portfolio-title">
+              Featured<br />Projects
+            </h2>
+            <p class="portfolio-description">
+              A collection of recent projects showcasing user-centered design,
+              creative problem solving, and strategic thinking.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Social Media Section -->
+      <section
+        class="social-section"
+        aria-labelledby="social-title"
+        role="region"
+      >
+        <h2 id="social-title" class="visually-hidden">
+          Follow the social media
+        </h2>
+
+        <div class="social-grid">
+          <a
+            href="https://www.xiaohongshu.com/user/profile/5a08321011be106f59fcac05?xsec_token=YB3wvn_Bdiy01lWbbCsbhBz02KOt3BWuqcsCT7s2jnTPU=&xsec_source=app_share&xhsshare=CopyLink&appuid=5a08321011be106f59fcac05&apptime=1754355841&share_id=add7e091bb2148238eb21c7fea0722b8"
+            class="social-card"
+            aria-label="Follow the rednote - opens in new tab"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="social-icon" aria-hidden="true">
+              <img
+                src="images\rednoteicon.jpg"
+                alt="rednote"
+                width="40"
+                height="40"
+                style="width: 2.5rem; height: 2.5rem"
+                loading="lazy"
+              />
+            </div>
+            <div class="social-name">REDNOTE</div>
+            <div class="social-action">VISIT REDNOTE</div>
+          </a>
+
+          <a
+            href="https://www.instagram.com/hszchelsea?igsh=ZnFnb2FqaWpzbTMw&utm_source=qr"
+            class="social-card"
+            aria-label="Follow the Instagram - opens in new tab"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="social-icon" aria-hidden="true">
+              <img
+                src="images\insicon.jpg"
+                alt="instagram"
+                width="40"
+                height="40"
+                style="width: 2.5rem; height: 2.5rem"
+                loading="lazy"
+              />
+            </div>
+            <div class="social-name">INSTAGRAM</div>
+            <div class="social-action">VISIT INSTAGRAM</div>
+          </a>
+
+          <a
+            href="https://v.douyin.com/Yt3fW5uyzdI/ 5@8.com :3pm"
+            class="social-card"
+            aria-label="View TIKTOK - opens in new tab"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="social-icon" aria-hidden="true">
+              <img
+                src="images\tiktokicon.jpg"
+                alt="tiktok"
+                width="40"
+                height="40"
+                style="width: 2.5rem; height: 2.5rem"
+                loading="lazy"
+              />
+            </div>
+            <div class="social-name">TIKTOK</div>
+            <div class="social-action">VISIT TIKTOK</div>
+          </a>
+
+          <a
+            href="https://discord.gg/f7JPe6wu"
+            class="social-card"
+            aria-label="View chelsea's designs on Discord - opens in new tab"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="social-icon" aria-hidden="true">
+              <img
+                src="images\dcicon.jpg"
+                alt="discord"
+                width="40"
+                height="40"
+                style="width: 2.5rem; height: 2.5rem"
+                loading="lazy"
+              />
+            </div>
+            <div class="social-name">DISCORD</div>
+            <div class="social-action">VISIT DISCORD</div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
